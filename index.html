@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intermediate HTML, CSS & JS – Task 2</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">Timeline • 9 Days | Task 2</span>
+      <h1>Intermediate HTML, CSS & JavaScript</h1>
+      <p>Build responsive, interactive and modern web interfaces</p>
+    </div>
+
+    <div class="blob blob1"></div>
+    <div class="blob blob2"></div>
+  </header>
+
+  <!-- OBJECTIVE -->
+  <section class="section">
+    <div class="card objective">
+      <h2>🎯 Objective</h2>
+      <p>
+        Enhance HTML & CSS skills and master JavaScript DOM manipulation by
+        building a real-world responsive web interface.
+      </p>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section class="section">
+    <h2 class="section-title">📌 Learning Steps</h2>
+
+    <div class="steps-grid">
+      <div class="step-card gradient1">
+        <h3>Contact Form</h3>
+        <p>Build and style forms using HTML & CSS</p>
+      </div>
+
+      <div class="step-card gradient2">
+        <h3>Form Validation</h3>
+        <p>Validate user input with JavaScript</p>
+      </div>
+
+      <div class="step-card gradient3">
+        <h3>Responsive Layout</h3>
+        <p>Flexbox & CSS Grid with media queries</p>
+      </div>
+
+      <div class="step-card gradient4">
+        <h3>Dynamic To-Do</h3>
+        <p>Add & remove tasks using DOM</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section class="section">
+    <div class="glass-card">
+      <h2>📨 Contact Form</h2>
+
+      <form id="contactForm">
+        <div class="field">
+          <input type="text" id="name" required />
+          <label>Name</label>
+        </div>
+
+        <div class="field">
+          <input type="email" id="email" required />
+          <label>Email</label>
+        </div>
+
+        <div class="field">
+          <textarea id="message" required></textarea>
+          <label>Message</label>
+        </div>
+
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- TODO -->
+  <section class="section">
+    <div class="card">
+      <h2>📝 Dynamic To-Do List</h2>
+
+      <div class="todo-input">
+        <input type="text" id="taskInput" placeholder="Enter a task..." />
+        <button onclick="addTask()">Add</button>
+      </div>
+
+      <ul id="taskList"></ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 • Portfolio Project • HTML • CSS • JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
